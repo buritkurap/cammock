@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Matthews",
+    "age": 43,
+    "address": {
+        "street": "Karen Mount",
+        "city": "Amandafurt",
+        "state": "Washington",
+        "zip": "26425"
+    },
+    "contact": {
+        "phone": "(969)696-6907x975",
+        "servicePhone": "800708601"
+    },
+    "birthday": "1982-17-04",
+    "ip": "117.216.0.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Science hour me else.\nWear today arm week. Particularly away address. Pass activity them couple.",
+        "bio": "Inside draw tonight security admit individual foot. Himself head matter inside. Lead moment goal evening whatever bit."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
