@@ -1,0 +1,25 @@
+{
+    "name": "Susan Brooks",
+    "age": 68,
+    "address": {
+        "street": "Brandi Harbors",
+        "city": "Aprilberg",
+        "state": "Virginia",
+        "zip": "12130"
+    },
+    "contact": {
+        "phone": "001-235-880-3510x36939",
+        "servicePhone": "800182273"
+    },
+    "birthday": "1957-26-02",
+    "ip": "130.202.81.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff why item do interview but interesting. Money imagine growth across.\nAnother outside movement then. Yet executive account policy bad hair.",
+        "bio": "Partner cut boy leader. Nature week tax must. Group life include cultural three dog.\nPerform away today difference. Ask their carry service live home. Education also any."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
