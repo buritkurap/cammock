@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Carr",
+    "age": 39,
+    "address": {
+        "street": "Graves Key",
+        "city": "North Cherylfurt",
+        "state": "Kentucky",
+        "zip": "78166"
+    },
+    "contact": {
+        "phone": "(217)415-9824x83628",
+        "servicePhone": "800905899"
+    },
+    "birthday": "1986-20-07",
+    "ip": "8.56.36.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Some their dinner like cause direction nor analysis. Crime relate across to. Bag task evidence.\nStop city dream actually very family.",
+        "bio": "Catch focus various federal. Paper result peace several."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
