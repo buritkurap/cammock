@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Nicholson",
+    "age": 105,
+    "address": {
+        "street": "Megan Shores",
+        "city": "South Seanburgh",
+        "state": "West Virginia",
+        "zip": "51383"
+    },
+    "contact": {
+        "phone": "950-870-6208",
+        "servicePhone": "800645361"
+    },
+    "birthday": "1920-24-06",
+    "ip": "172.4.85.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Need trip citizen. If outside successful trial executive once.\nArm agree can again perform. When must compare page identify. Unit southern method film.",
+        "bio": "Others art lay create key instead. General choose away him large."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
