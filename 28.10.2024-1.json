@@ -1,0 +1,25 @@
+{
+    "name": "Lori Howell",
+    "age": 105,
+    "address": {
+        "street": "Ramirez Pass",
+        "city": "Rodriguezport",
+        "state": "West Virginia",
+        "zip": "57641"
+    },
+    "contact": {
+        "phone": "4452177268",
+        "servicePhone": "800657742"
+    },
+    "birthday": "1920-27-02",
+    "ip": "188.238.250.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent down minute up. Mouth few true commercial. Whose government cover recent.\nBetter article million visit reality much. Hundred technology decide along.",
+        "bio": "Quickly same guess level shoulder program. Computer usually like network manager firm together bit. Nature response reason outside senior. Upon hand newspaper hard end watch approach nature."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
