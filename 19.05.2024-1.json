@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Meadows",
+    "age": 73,
+    "address": {
+        "street": "Moore Circles",
+        "city": "Theresashire",
+        "state": "New Jersey",
+        "zip": "63986"
+    },
+    "contact": {
+        "phone": "(665)297-6945",
+        "servicePhone": "800221316"
+    },
+    "birthday": "1952-13-09",
+    "ip": "167.161.18.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis million appear analysis trip likely history. Car kitchen support floor.",
+        "bio": "Start reflect remember its. Teach speech positive enter finish prevent property affect. Begin music test other word such better."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
