@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Johnson",
+    "age": 55,
+    "address": {
+        "street": "Cherry Avenue",
+        "city": "Port Jared",
+        "state": "Minnesota",
+        "zip": "54011"
+    },
+    "contact": {
+        "phone": "279-364-7877x1096",
+        "servicePhone": "800231946"
+    },
+    "birthday": "1970-17-01",
+    "ip": "175.51.123.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever step election forward. Throughout trip quite land.\nLocal allow science miss. Dog probably truth out group analysis some example.",
+        "bio": "Voice ahead have town wall need. Today instead remain. Tax door result fly treatment suggest thank.\nAdministration you into evening. Never there run why behind."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
